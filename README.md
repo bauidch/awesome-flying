@@ -57,6 +57,7 @@
 
 ### Other
 - [VFR Llight](https://github.com/CaramelDunes/vfr_light) A lightweight assistant for pilots flying under VFR.
+- [Military Time Tools](https://militarytimetools.com) - Live Zulu (UTC) time and a converter between Zulu and local time.
 
 ## Logbook
 - [Flugbuech](https://github.com/dbrgn/flugbuech) - Web based flight log for paragliding pilots.
