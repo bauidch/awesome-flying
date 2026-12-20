@@ -69,6 +69,7 @@
 - [Aircraft Logbook](https://github.com/odch/aircraft-logbook) - Web application for digital aircraft logbooks
 - [openPilotLog](https://github.com/fiffty-50/openpilotlog) - A FOSS pilot logbook written in C++(Qt5)
 - [Pilot Log](https://github.com/zyv/pilot_log) - Simple Django pilot log webapp
+- [Log Hobbs](https://loghobbs.com) - Pilot logbook for the web and iPhone that logs each flight when you land and scans paper logbook pages in `FREE + PAID`
 
 ## Fightradar/Trackers
 - [flightradar24](https://www.flightradar24.com)
