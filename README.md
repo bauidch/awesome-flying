@@ -19,6 +19,7 @@
 
 ## Other Lists
 - [open-source-aviation](https://github.com/lucianosrp/open-source-aviation) - A list of open-source aviation projects and data
+- [awesome-air-traffic-control](https://github.com/arquicanedo/awesome-air-traffic-control) - Air traffic control simulators, radar clients, research platforms, data tools, and training material.
 
 ## Flight planning
 - [navplan.ch](navplan.ch) - VFR flight planning online. Open-source, non-commercial hobbyist project with a main focus on Switzerland. ([Source Code](https://github.com/opacopac/navplan))
