@@ -33,6 +33,7 @@
 - [Runway Chooser](https://runway.airportdb.io) - Easy way to find the best runway for takeoff or land. Enter airport ICAO code and get runways suggestions based on wind data. ([Source Code](https://github.com/epranka/runway-app))
 - [Flyr](https://myflyr.com) `iOS`
 - [autorouter](https://www.autorouter.aero)
+- [ai-aero-tools](https://github.com/orad86/ai-aero-tools) - Open-source tools that let an AI assistant plan a flight and build a printable briefing. For planning and study only.
 
 ### Maps
 - [Open Flightmaps](https://www.openflightmaps.org) Free and open source database of aeronautical objects for the rendering of high quality VFR maps
