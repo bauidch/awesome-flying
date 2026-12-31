@@ -97,6 +97,7 @@
 - [AirportDB](https://airportdb.io) - This is a JSON database that contains about 60k airports with their runways, communication frequencies, navaids, countries, and regions information.
 - [OpenAIP](https://www.openaip.net) - Free Worldwide Aviation Database
 - [SkyLink API](https://skylinkapi.com/) `FREE/PAID` - All-in-one aviation REST API: ADS-B, NOTAMs, aerodrome charts, carbon estimates, and ML flight-time prediction.
+- [Firecrawl](https://www.firecrawl.dev/?utm_source=awesome-flying&utm_medium=integration) `FREE/PAID` - Flight status, airport arrival and departure boards, and ICAO and IATA standards search for apps and AI agents, through [Firecrawl Alexandria](https://alexandria.firecrawl.dev/providers/flightaware?utm_source=awesome-flying&utm_medium=integration).
 
 ## Multi Tools
 - [flylog](https://flylog.io)
