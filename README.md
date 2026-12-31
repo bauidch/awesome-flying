@@ -95,6 +95,7 @@
 
 ## APIs
 - [AirportDB](https://airportdb.io) - This is a JSON database that contains about 60k airports with their runways, communication frequencies, navaids, countries, and regions information.
+- [MileArc Flight Distance API](https://flightmilecalculator.com/api/) `FREE` - Free no-key JSON API and MCP server for WGS-84 great-circle distance, block time, CO2, and EU261 bands across 4,080+ airports. ([Source](https://github.com/victorjones2027/flight-miles-geodesic))
 - [OpenAIP](https://www.openaip.net) - Free Worldwide Aviation Database
 - [SkyLink API](https://skylinkapi.com/) `FREE/PAID` - All-in-one aviation REST API: ADS-B, NOTAMs, aerodrome charts, carbon estimates, and ML flight-time prediction.
 
