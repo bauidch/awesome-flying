@@ -95,6 +95,7 @@
 
 ## APIs
 - [AirportDB](https://airportdb.io) - This is a JSON database that contains about 60k airports with their runways, communication frequencies, navaids, countries, and regions information.
+- [NomyParts open data](https://www.nomyparts.com/developers/) - Free JSON API and MCP server with specifications of drone and eVTOL components (CC BY 4.0).
 - [OpenAIP](https://www.openaip.net) - Free Worldwide Aviation Database
 - [SkyLink API](https://skylinkapi.com/) `FREE/PAID` - All-in-one aviation REST API: ADS-B, NOTAMs, aerodrome charts, carbon estimates, and ML flight-time prediction.
 
